@@ -1,0 +1,12 @@
+.parent {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: lightgray;
+    padding: 20px;
+}
+
+.parent div {
+    background-color: orange;
+    padding: 30px;
+}
