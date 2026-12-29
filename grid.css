@@ -1,0 +1,11 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    gap: 15px;
+}
+
+.grid div {
+    background-color: lightgreen;
+    padding: 30px;
+    text-align: center;
+}
